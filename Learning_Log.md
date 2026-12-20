@@ -1,3 +1,7 @@
-in this section i learn about the basic api call to the open ai llm using api key and query 
-it returns me the response for the first query with greeting and i told it to Remember my name 
-after second call i asked question about my name and it gives nothing because it does not have the memory
+Stateless calls: Independent requests don't carry memory from earlier turns.
+
+Context injection: Re-sending past turns restores recall, at the cost of higher token usage.
+
+Cost & limit ceiling: Growing histories eventually hit context windows and inflate billing.
+
+Context compression: Techniques like summarization or selective retrieval keep only what matters.
